@@ -1,234 +1,156 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Three Star Media</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/styles.css">
 
-    <title>Three Star Media</title>
-
-    <!-- Google Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-
-    <!-- CSS Stylesheet -->
-    <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body>
+  <div class="container">
 
-    <!-- Header -->
     <header class="site-header">
-        <div class="container header-content">
-            <a href="#home" class="logo">
-                <img src="images/logo.png" alt="Three Star Media logo">
-            </a>
-
-            <nav>
-                <ul class="nav-list">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About Us</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#team">Team</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-
-            <form class="search-form">
-                <input type="search" placeholder="Search">
-                <button type="submit">Search</button>
-            </form>
-        </div>
+      <a href="#home" class="logo"><img src="images/logo.png" alt="Three Star Media logo"></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <form class="search" role="search">
+        <label for="search" class="visually-hidden">Search</label>
+        <input type="search" id="search" placeholder="Search">
+        <button type="submit" aria-label="Submit search">&#128269;</button>
+      </form>
     </header>
 
     <main>
+      <section id="home" class="hero">
+        <div class="hero-text">
+          <h1>Welcome to Three Star Media</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam, assumenda beatae. Animi et fuga accusamus ullam consequuntur.</p>
+          <a href="#contact" class="btn">Connect with us &#9654;</a>
+        </div>
+      </section>
 
-        <!-- Welcome Section -->
-        <section class="welcome" id="home">
-            <div class="container welcome-content">
-                <h1>Welcome to Three Star Media</h1>
-                <p>
-                    We help businesses grow through creative digital
-                    solutions, marketing and media services.
-                </p>
-                <a href="#contact" class="button">Connect with us</a>
-            </div>
-        </section>
+      <section id="about" class="about">
+        <img src="images/about-us.jpg" alt="Office with a ping pong table">
+        <div class="about-text">
+          <h2>About Us</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero unde repellendus exercitationem asperiores dolores, maxime soluta nostrum pariatur aliquam consequuntur atque.</p>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, velit ipsam? Atque accusamus, excepturi corrupti sunt reiciendis soluta.</p>
+        </div>
+      </section>
 
-        <!-- About Us -->
-        <section class="about section" id="about">
-            <div class="container about-content">
-                <img src="images/about-us.jpg" alt="About Three Star Media">
+      <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="service-list">
+          <article class="card">
+            <img src="images/digital.jpg" alt="Person using a phone beside a laptop">
+            <h3>Digital Transformation</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui.</p>
+            <a href="#" class="btn">Digital Plans &#9654;</a>
+          </article>
+          <article class="card">
+            <img src="images/marketing.jpg" alt="Laptop showing analytics charts">
+            <h3>Marketing</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui.</p>
+            <a href="#" class="btn">Marketing Plans &#9654;</a>
+          </article>
+          <article class="card">
+            <img src="images/video.jpg" alt="Hand holding a phone with a video app">
+            <h3>Video Production</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui.</p>
+            <a href="#" class="btn">Video Plans &#9654;</a>
+          </article>
+          <article class="card">
+            <img src="images/web.jpg" alt="Phone and notebook on a desk">
+            <h3>Web Development</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui.</p>
+            <a href="#" class="btn">Web Plans &#9654;</a>
+          </article>
+          <article class="card">
+            <img src="images/print.jpg" alt="Row of newspaper boxes on a street">
+            <h3>Print</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui.</p>
+            <a href="#" class="btn">Print Plans &#9654;</a>
+          </article>
+        </div>
+      </section>
 
-                <div>
-                    <h2>About Us</h2>
-                    <p>
-                        Three Star Media is a creative media company
-                        dedicated to helping businesses communicate,
-                        connect and grow.
-                    </p>
-                </div>
-            </div>
-        </section>
+      <section class="vision">
+        <h2>Our Vision</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et voluptatem deleniti, quasi rerum est commodi.</p>
+        <a href="#" class="btn">Learn More &#9654;</a>
+      </section>
 
-        <!-- Services -->
-        <section class="services section" id="services">
-            <div class="container">
-                <h2>Our Services</h2>
+      <section id="team" class="team">
+        <h2>Our Team</h2>
+        <div class="team-list">
+          <article class="card">
+            <img src="images/john.jpg" alt="Portrait of John Doe">
+            <h3>John Doe</h3>
+            <p class="role">CEO and Co-owner</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores architecto harum sit voluptatum tempora.</p>
+          </article>
+          <article class="card">
+            <img src="images/bob.jpg" alt="Portrait of Bob Rite">
+            <h3>Bob Rite</h3>
+            <p class="role">CFO and Co-owner</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores architecto harum sit voluptatum tempora.</p>
+          </article>
+        </div>
+      </section>
 
-                <div class="service-grid">
-
-                    <article class="service-card">
-                        <img src="images/digital.jpg" alt="Digital transformation">
-                        <div class="card-content">
-                            <h3>Digital Transformation</h3>
-                            <p>Creative digital solutions to improve your business.</p>
-                            <a href="#contact" class="button">Learn More</a>
-                        </div>
-                    </article>
-
-                    <article class="service-card">
-                        <img src="images/marketing.jpg" alt="Marketing">
-                        <div class="card-content">
-                            <h3>Marketing</h3>
-                            <p>Marketing strategies that connect with your audience.</p>
-                            <a href="#contact" class="button">Learn More</a>
-                        </div>
-                    </article>
-
-                    <article class="service-card">
-                        <img src="images/video.jpg" alt="Video production">
-                        <div class="card-content">
-                            <h3>Video Production</h3>
-                            <p>Professional video content for your brand.</p>
-                            <a href="#contact" class="button">Learn More</a>
-                        </div>
-                    </article>
-
-                    <article class="service-card">
-                        <img src="images/web.jpg" alt="Web development">
-                        <div class="card-content">
-                            <h3>Web Development</h3>
-                            <p>Modern websites designed for your business.</p>
-                            <a href="#contact" class="button">Learn More</a>
-                        </div>
-                    </article>
-
-                    <article class="service-card">
-                        <img src="images/print.jpg" alt="Print services">
-                        <div class="card-content">
-                            <h3>Print</h3>
-                            <p>Professional print solutions for your brand.</p>
-                            <a href="#contact" class="button">Learn More</a>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- Our Vision -->
-        <section class="vision section">
-            <div class="container vision-content">
-                <img src="images/vision.jpg" alt="Our vision">
-                <div>
-                    <h2>Our Vision</h2>
-                    <p>
-                        Our vision is to create meaningful connections
-                        through creativity, innovation and technology.
-                    </p>
-                    <a href="#contact" class="button">Learn More</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Our Team -->
-        <section class="team section" id="team">
-            <div class="container">
-                <h2>Our Team</h2>
-
-                <div class="team-grid">
-                    <article class="team-member">
-                        <img src="images/john.jpg" alt="John">
-                        <div class="card-content">
-                            <h3>John</h3>
-                            <h4>CEO and Founder</h4>
-                            <p>Leading our team with creativity and experience.</p>
-                        </div>
-                    </article>
-
-                    <article class="team-member">
-                        <img src="images/bob.jpg" alt="Bob">
-                        <div class="card-content">
-                            <h3>Bob</h3>
-                            <h4>Marketing Manager</h4>
-                            <p>Helping brands reach their audience.</p>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact -->
-        <section class="contact section" id="contact">
-            <div class="container">
-                <h2>Contact Us</h2>
-
-                <div class="contact-grid">
-                    <form class="contact-form">
-                        <label for="name">Full Name</label>
-                        <input type="text" id="name" name="name" required>
-
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" required>
-
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5" required></textarea>
-
-                        <button type="submit" class="button">Send</button>
-                    </form>
-
-                    <div class="hours">
-                        <h3>Hours of Operation</h3>
-
-                        <table>
-                            <thead>
-                                <tr>
-                                    <th>Days</th>
-                                    <th>Hours</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Monday - Friday</td>
-                                    <td>9 AM - 6 PM</td>
-                                </tr>
-                                <tr>
-                                    <td>Saturday - Sunday</td>
-                                    <td>Closed</td>
-                                </tr>
-                            </tbody>
-                        </table>
-
-                        <h3>Location</h3>
-                        <div class="map-placeholder">
-                            Our Location
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
+      <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-grid">
+          <div class="contact-form">
+            <h3>Send us a message</h3>
+            <form action="#" method="post">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6"></textarea>
+              <button type="submit" class="btn">Send</button>
+            </form>
+          </div>
+          <div class="hours">
+            <h3>Hours of operation</h3>
+            <table>
+              <thead>
+                <tr><th>Days</th><th>Hours</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Monday - Friday</td><td>9 AM - 6 PM</td></tr>
+                <tr><td>Saturday - Sunday</td><td>Closed</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="location">
+            <h3>Location</h3>
+            <!-- Replace src with your own Google Maps embed link -->
+            <iframe src="https://www.google.com/maps?q=Algonquin+College+Ottawa&output=embed" title="Map of our location" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <!-- Footer -->
     <footer class="site-footer">
-        <div class="container">
-            <p>Copyright © 2026 Three Star Media</p>
-            <p>All images and content used for educational purposes.</p>
-        </div>
+      <p>&copy; Copyright Three Star Media, 2020</p>
+      <p>All images are taken from <a href="https://unsplash.com">Unsplash</a></p>
     </footer>
 
+  </div>
 </body>
 </html>
