@@ -1,0 +1,360 @@
+
+/* =========================
+   CSS RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   GENERAL STYLES
+========================= */
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: #222;
+    background-color: white;
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.section {
+    padding: 30px 0;
+}
+
+h1, h2, h3 {
+    line-height: 1.3;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   HEADER
+   Flexbox layout
+========================= */
+
+.site-header {
+    background-color: #222;
+    color: white;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 150px;
+}
+
+.nav-list {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    text-align: center;
+    gap: 12px;
+}
+
+.nav-list a {
+    display: block;
+    padding: 8px;
+}
+
+.nav-list a:hover {
+    background-color: #c78c06;
+    color: #222;
+}
+
+.search-form {
+    display: flex;
+    width: 100%;
+}
+
+.search-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+}
+
+.search-form button {
+    padding: 10px;
+    background-color: #c78c06;
+    border: none;
+}
+
+/* =========================
+   WELCOME
+========================= */
+
+.welcome {
+    background: linear-gradient(rgba(34,34,34,0.65), rgba(34,34,34,0.65)),
+                url("../images/main-banner.jpg") center/cover no-repeat;
+    color: white;
+    padding: 80px 0;
+}
+
+.welcome h1 {
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+}
+
+.welcome p {
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    background-color: #c78c06;
+    color: #222;
+    padding: 15px 22px;
+    margin-top: 15px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #ffe6ac;
+}
+
+/* =========================
+   ABOUT US
+========================= */
+
+.about {
+    background-color: #ffe6ac;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.about-content img {
+    height: auto;
+}
+
+/* =========================
+   SERVICES
+   CSS GRID layout
+========================= */
+
+.services {
+    background-color: white;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.service-card {
+    background-color: #ffe6ac;
+}
+
+.service-card img {
+    width: 100%;
+    height: auto;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    margin-bottom: 10px;
+}
+
+/* =========================
+   OUR VISION
+========================= */
+
+.vision {
+    background-color: #222;
+    color: white;
+}
+
+.vision-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.vision-content img {
+    height: auto;
+}
+
+/* =========================
+   OUR TEAM
+========================= */
+
+.team-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.team-member {
+    background-color: #ffe6ac;
+}
+
+.team-member h4 {
+    border-bottom: 2px solid #c78c06;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #222;
+    font: inherit;
+}
+
+.contact-form button {
+    align-self: flex-start;
+}
+
+.hours table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0 30px;
+}
+
+.hours th,
+.hours td {
+    border: 1px solid #222;
+    padding: 12px;
+    text-align: left;
+}
+
+.hours th {
+    background-color: #ffe6ac;
+}
+
+.map-placeholder {
+    background-color: #ffe6ac;
+    min-height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.site-footer {
+    background-color: #222;
+    color: #c78c06;
+    padding: 25px 0;
+    text-align: center;
+}
+
+/* =========================
+   DESKTOP
+   Media Query: 760px
+========================= */
+
+@media screen and (min-width: 760px) {
+
+    .header-content {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .search-form {
+        width: 180px;
+    }
+
+    .welcome {
+        padding: 130px 0;
+    }
+
+    .welcome h1 {
+        font-size: 3.5rem;
+        max-width: 700px;
+    }
+
+    .about-content {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .about-content img,
+    .about-content > div {
+        width: 50%;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .vision-content {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .vision-content img,
+    .vision-content > div {
+        width: 50%;
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}

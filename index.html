@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Three Star Media</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="#home" class="logo">
+                <img src="images/logo.png" alt="Three Star Media logo">
+            </a>
+
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#team">Team</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <form class="search-form">
+                <input type="search" placeholder="Search">
+                <button type="submit">Search</button>
+            </form>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Welcome Section -->
+        <section class="welcome" id="home">
+            <div class="container welcome-content">
+                <h1>Welcome to Three Star Media</h1>
+                <p>
+                    We help businesses grow through creative digital
+                    solutions, marketing and media services.
+                </p>
+                <a href="#contact" class="button">Connect with us</a>
+            </div>
+        </section>
+
+        <!-- About Us -->
+        <section class="about section" id="about">
+            <div class="container about-content">
+                <img src="images/about-us.jpg" alt="About Three Star Media">
+
+                <div>
+                    <h2>About Us</h2>
+                    <p>
+                        Three Star Media is a creative media company
+                        dedicated to helping businesses communicate,
+                        connect and grow.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="services section" id="services">
+            <div class="container">
+                <h2>Our Services</h2>
+
+                <div class="service-grid">
+
+                    <article class="service-card">
+                        <img src="images/digital.jpg" alt="Digital transformation">
+                        <div class="card-content">
+                            <h3>Digital Transformation</h3>
+                            <p>Creative digital solutions to improve your business.</p>
+                            <a href="#contact" class="button">Learn More</a>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <img src="images/marketing.jpg" alt="Marketing">
+                        <div class="card-content">
+                            <h3>Marketing</h3>
+                            <p>Marketing strategies that connect with your audience.</p>
+                            <a href="#contact" class="button">Learn More</a>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <img src="images/video.jpg" alt="Video production">
+                        <div class="card-content">
+                            <h3>Video Production</h3>
+                            <p>Professional video content for your brand.</p>
+                            <a href="#contact" class="button">Learn More</a>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <img src="images/web.jpg" alt="Web development">
+                        <div class="card-content">
+                            <h3>Web Development</h3>
+                            <p>Modern websites designed for your business.</p>
+                            <a href="#contact" class="button">Learn More</a>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <img src="images/print.jpg" alt="Print services">
+                        <div class="card-content">
+                            <h3>Print</h3>
+                            <p>Professional print solutions for your brand.</p>
+                            <a href="#contact" class="button">Learn More</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Vision -->
+        <section class="vision section">
+            <div class="container vision-content">
+                <img src="images/vision.jpg" alt="Our vision">
+                <div>
+                    <h2>Our Vision</h2>
+                    <p>
+                        Our vision is to create meaningful connections
+                        through creativity, innovation and technology.
+                    </p>
+                    <a href="#contact" class="button">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Team -->
+        <section class="team section" id="team">
+            <div class="container">
+                <h2>Our Team</h2>
+
+                <div class="team-grid">
+                    <article class="team-member">
+                        <img src="images/john.jpg" alt="John">
+                        <div class="card-content">
+                            <h3>John</h3>
+                            <h4>CEO and Founder</h4>
+                            <p>Leading our team with creativity and experience.</p>
+                        </div>
+                    </article>
+
+                    <article class="team-member">
+                        <img src="images/bob.jpg" alt="Bob">
+                        <div class="card-content">
+                            <h3>Bob</h3>
+                            <h4>Marketing Manager</h4>
+                            <p>Helping brands reach their audience.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <h2>Contact Us</h2>
+
+                <div class="contact-grid">
+                    <form class="contact-form">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+
+                        <button type="submit" class="button">Send</button>
+                    </form>
+
+                    <div class="hours">
+                        <h3>Hours of Operation</h3>
+
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Days</th>
+                                    <th>Hours</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Monday - Friday</td>
+                                    <td>9 AM - 6 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>Saturday - Sunday</td>
+                                    <td>Closed</td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <h3>Location</h3>
+                        <div class="map-placeholder">
+                            Our Location
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>Copyright © 2026 Three Star Media</p>
+            <p>All images and content used for educational purposes.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
